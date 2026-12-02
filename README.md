@@ -4,7 +4,7 @@
 
 **Status:** Engineering Specification / Applied Physics Blueprint · **TRL 1–2**  
 **Author:** Dwane Kimbrough (dwfirst)  
-**Ecosystem:** Component of COGNITIVE_HAVEN (links with [cryo_quantum_node](https://github.com), [ARCH-MONOLITH](https://github.com), [daxsi-explorer](https://github.com))
+**Ecosystem:** Component of COGNITIVE_HAVEN (links with [cryo_quantum_node](https://github.com/dwfirst), [ARCH-MONOLITH](https://github.com/dwfirst), [daxsi-explorer](https://github.com/dwfirst))
 
 ---
 
@@ -44,4 +44,5 @@ Unlike optical cameras or RF receivers that capture surface-level electromagneti
 
 ## License
 
-Copyright © 2026 **Dwane Kimbrough** (dwfirst). Licensed under **CC BY-NC-SA 4.0**. Full terms and commercial licensing inquiries available via GitHub ([https://github.com](https://github.com)).
+Copyright © 2026 **Dwane Kimbrough** (dwfirst). Licensed under **CC BY-NC-SA 4.0**. Full terms and commercial licensing inquiries available via GitHub ([https://github.com/dwfirst](https://github.com/dwfirst)).
+
